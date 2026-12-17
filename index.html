@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARC — Learn. Build. Rise.</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png?v=2" />
+  <link rel="apple-touch-icon" href="assets/favicon.png?v=2" />
+  <meta name="description" content="ARC offers personalized sessions with expert mentors who stay with you all the way: a Machine Learning course plus coding and aptitude tutoring." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=22" />
+</head>
+<body>
+
+  <!-- Line icons, used with <svg><use href="#i-..."/></svg> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-nodes" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><path d="M7 6.8 10.3 11M7 17.2l3.3-4.2M14 12h3"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="i-percent" viewBox="0 0 24 24"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/></symbol>
+    <symbol id="i-build" viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h7"/><path d="m15 16 2 2 4-4"/></symbol>
+    <symbol id="i-group" viewBox="0 0 24 24"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20a6 6 0 0 1 12 0M10 20a6 6 0 0 1 12 0"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3c.6 4.5 2.5 6.4 7 7-4.5.6-6.4 2.5-7 7-.6-4.5-2.5-6.4-7-7 4.5-.6 6.4-2.5 7-7Z"/><path d="M19 16c.2 1.5.9 2.2 2.4 2.4-1.5.2-2.2.9-2.4 2.4-.2-1.5-.9-2.2-2.4-2.4 1.5-.2 2.2-.9 2.4-2.4Z"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-9 6 6 0 0 1 11.4 1.5A3.8 3.8 0 0 1 17.5 18H7Z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6.5v5c0 4.8 3.4 8.3 8 9.5 4.6-1.2 8-4.7 8-9.5v-5L12 3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1.2"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1.2"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1.2"/></g><g fill="currentColor"><rect x="14" y="14" width="2.6" height="2.6" rx=".5"/><rect x="17.9" y="17.9" width="2.6" height="2.6" rx=".5"/><rect x="14" y="17.9" width="2.6" height="2.6" rx=".5"/><rect x="17.9" y="14" width="2.6" height="2.6" rx=".5"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.6l1.5 4-2 1.3a11 11 0 0 0 6.5 6.5l1.3-2 4 1.5v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M5 18.5V7a2.5 2.5 0 0 1 2.5-2.5h9A2.5 2.5 0 0 1 19 7v6.5a2.5 2.5 0 0 1-2.5 2.5H9l-4 2.5Z"/><path d="M9 9.5h6M9 12.5h4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+  </svg>
+
+  <!-- Soft fluid background -->
+  <div class="fluid-bg" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="nav-wrap">
+    <nav class="nav glass">
+      <a href="#about" class="brand" aria-label="ARC home">
+        <img class="logo-black" src="assets/arc-mark-black.png?v=2" alt="ARC" width="864" height="326" />
+        <img class="logo-white" src="assets/arc-mark-white.png?v=2" alt="" width="864" height="326" aria-hidden="true" />
+      </a>
+      <ul class="nav-links">
+        <li class="nav-pill" aria-hidden="true"></li>
+        <li><a href="#about" class="active">About</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#tutoring">Tutoring</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-dark btn-sm nav-cta">Get in touch</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===================== ABOUT / HERO ===================== -->
+    <section id="about" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="reveal">Not just tutoring.<br />Your&nbsp;own&nbsp;mentor.</h1>
+          <p class="lead reveal">
+            ARC isn't a crowded classroom or a pile of recorded videos. Every session is personalized,
+            led by a mentor who has mastered the subject. And when class ends, your mentor is still
+            just a message away, whenever you need a hand.
+          </p>
+          <div class="hero-actions reveal">
+            <a href="#courses" class="btn btn-dark">Explore courses <svg class="ic"><use href="#i-arrow"/></svg></a>
+          </div>
+          <ul class="hero-points reveal">
+            <li><svg class="ic"><use href="#i-check"/></svg> Mentors who master the subject</li>
+            <li><svg class="ic"><use href="#i-check"/></svg> Support whenever you need it</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal">
+          <!-- The rising arc, taken from the ARC logo's swoosh -->
+          <svg class="arc-art" viewBox="0 0 500 500" aria-hidden="true">
+            <defs>
+              <linearGradient id="arcFill" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#6b6b6b" />
+                <stop offset="0.28" stop-color="#151515" />
+                <stop offset="0.55" stop-color="#000" />
+                <stop offset="0.8" stop-color="#262626" />
+                <stop offset="1" stop-color="#0a0a0a" />
+              </linearGradient>
+              <linearGradient id="arcEdge" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0" stop-color="#fff" stop-opacity="0" />
+                <stop offset="0.5" stop-color="#fff" stop-opacity="0.75" />
+                <stop offset="1" stop-color="#fff" stop-opacity="0.25" />
+              </linearGradient>
+              <radialGradient id="arcShadow">
+                <stop offset="0" stop-color="#000" stop-opacity="0.22" />
+                <stop offset="1" stop-color="#000" stop-opacity="0" />
+              </radialGradient>
+              <radialGradient id="nodeFill" cx="0.35" cy="0.3" r="0.8">
+                <stop offset="0" stop-color="#fff" />
+                <stop offset="1" stop-color="#bdbdbd" />
+              </radialGradient>
+              <mask id="arcReveal">
+                <path class="arc-draw" d="M20 480 C110 300 260 140 492 88" pathLength="1000" />
+              </mask>
+            </defs>
+
+            <ellipse cx="260" cy="488" rx="240" ry="16" fill="url(#arcShadow)" />
+
+
+            <g mask="url(#arcReveal)">
+              <path class="arc-body" d="M20 480 C110 290 250 120 490 50 L494 125 C270 190 150 340 20 480 Z" fill="url(#arcFill)" />
+              <path class="arc-edge" d="M20 480 C110 290 250 120 490 50" fill="none" stroke="url(#arcEdge)" />
+              <path d="M24 474 C150 336 270 192 492 120" fill="none" stroke="#fff" stroke-opacity="0.14" stroke-width="2" />
+              <path class="arc-sheen" d="M20 480 C110 290 250 120 490 50" pathLength="1000" fill="none" />
+            </g>
+
+            <g class="arc-nodes">
+              <circle cx="80" cy="369" r="10" />
+              <circle cx="199" cy="220" r="10" />
+              <circle cx="358" cy="103" r="10" />
+            </g>
+          </svg>
+
+          <div class="float-card glass tilt fc-1">
+            <span class="fc-icon"><svg><use href="#i-nodes"/></svg></span>
+            <div><strong>Machine Learning</strong><small>Now enrolling</small></div>
+          </div>
+          <div class="float-card glass tilt fc-2">
+            <span class="fc-icon"><svg><use href="#i-code"/></svg></span>
+            <div><strong>Coding tutoring</strong><small>Personalized sessions</small></div>
+          </div>
+          <div class="float-card glass tilt fc-3">
+            <span class="fc-icon"><svg><use href="#i-percent"/></svg></span>
+            <div><strong>Aptitude</strong><small>Placement ready</small></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- About details -->
+      <div class="container about-block">
+        <div class="section-head reveal">
+          <h2>We teach the way you actually learn.</h2>
+          <p>
+            Most online courses hand you hours of video and leave you alone with it. We do the opposite.
+            Every learner at ARC gets live sessions, a mentor who knows their name, and projects that
+            prove what they can do, not just a certificate that says they watched.
+          </p>
+        </div>
+
+        <div class="values">
+          <article class="glass card value reveal tilt">
+            <div class="icon-bubble"><svg><use href="#i-user"/></svg></div>
+            <h3>Mentor-led</h3>
+            <p>Learn live from people who build with these tools every day, and get your doubts cleared on the spot.</p>
+          </article>
+          <article class="glass card value reveal tilt">
+            <div class="icon-bubble"><svg><use href="#i-build"/></svg></div>
+            <h3>Project-first</h3>
+            <p>Every concept ends in something you build. You leave with a portfolio, not just notes.</p>
+          </article>
+          <article class="glass card value reveal tilt">
+            <div class="icon-bubble"><svg><use href="#i-group"/></svg></div>
+            <h3>Personalized</h3>
+            <p>Sessions shaped around you: your level, your goals and the pace that works for you.</p>
+          </article>
+          <article class="glass card value reveal tilt">
+            <div class="icon-bubble"><svg><use href="#i-target"/></svg></div>
+            <h3>Outcome-focused</h3>
+            <p>From exams to interviews to your first real model, we plan backwards from where you want to be.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== COURSES ===================== -->
+    <section id="courses" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Start with what's shaping the future.</h2>
+          <p>Our first course is live. More tracks are on the way, each built with the same mentor-led, project-first approach.</p>
+        </div>
+
+        <!-- Featured: Machine Learning -->
+        <article class="featured reveal" id="ml-course">
+          <div class="featured-sheen" aria-hidden="true"></div>
+          <div class="featured-main">
+            <div class="featured-top">
+              <span class="badge badge-live"><span class="pulse"></span> Enrolling now</span>
+              <span class="badge badge-soft">Beginner to intermediate</span>
+            </div>
+            <h3 class="featured-title">Machine Learning</h3>
+            <p class="featured-sub">From Python basics to deploying your own models.</p>
+            <p class="featured-desc">
+              A complete, hands-on path into machine learning. You'll understand how models actually work,
+              not just how to call them, then apply that on real datasets and ship projects you can show
+              in interviews.
+            </p>
+
+            <div class="meta-row">
+              <div class="meta"><span class="meta-label">Format</span><span class="meta-value">Live online</span></div>
+              <div class="meta"><span class="meta-label">Learning style</span><span class="meta-value">Project-based</span></div>
+              <div class="meta"><span class="meta-label">Support</span><span class="meta-value">Mentor and doubt sessions</span></div>
+            </div>
+
+            <div class="featured-actions">
+              <a href="#contact" class="btn btn-white">Enroll now <svg class="ic"><use href="#i-arrow"/></svg></a>
+              <a href="#contact" class="btn btn-outline">Request syllabus</a>
+            </div>
+
+            <div class="why">
+              <h4>Why learn it with ARC</h4>
+              <ul class="why-list">
+                <li>
+                  <span class="why-ic"><svg><use href="#i-user"/></svg></span>
+                  <div><strong>Learn from people who do this for real</strong><small>Your mentors are well-versed in machine learning and teach from real projects, not just slides.</small></div>
+                </li>
+                <li>
+                  <span class="why-ic"><svg><use href="#i-target"/></svg></span>
+                  <div><strong>Personalized to you</strong><small>The pace, examples and practice are shaped around your level and your goals.</small></div>
+                </li>
+                <li>
+                  <span class="why-ic"><svg><use href="#i-chat"/></svg></span>
+                  <div><strong>Help when you're stuck</strong><small>Questions don't have to wait for the next class. Your mentor stays within reach between sessions.</small></div>
+                </li>
+              </ul>
+              <div class="why-stats">
+                <div><b>10</b><span>weeks, on weekends</span></div>
+                <div><b>~40</b><span>hours of live sessions</span></div>
+                <div><b>1</b><span>working ML app you build</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="featured-side">
+            <div class="side-head">
+              <h4>What you'll learn</h4>
+              <span>10 weeks, on weekends</span>
+            </div>
+            <ol class="modules">
+              <li><span class="wk">Week 1</span><div><strong>AI landscape and setup</strong><small>AI, ML, DL and GenAI; Python, notebooks and datasets</small></div></li>
+              <li><span class="wk">Week 2</span><div><strong>How AI systems learn</strong><small>Learning paradigms; NumPy, Pandas and visualization</small></div></li>
+              <li><span class="wk">Week 3</span><div><strong>Data preparation</strong><small>Cleaning, encoding, scaling, feature engineering, data leakage</small></div></li>
+              <li><span class="wk">Week 4</span><div><strong>Supervised learning</strong><small>Linear and logistic regression, KNN, Naive Bayes, decision trees</small></div></li>
+              <li><span class="wk">Week 5</span><div><strong>Unsupervised learning</strong><small>K-Means, clustering, PCA, Random Forest and boosting</small></div></li>
+              <li><span class="wk">Week 6</span><div><strong>Evaluation and reliable ML</strong><small>Metrics, cross-validation, tuning and error analysis</small></div></li>
+              <li><span class="wk">Week 7</span><div><strong>Deep learning foundations</strong><small>Neural networks in PyTorch; CNN, RNN and Transformer overview</small></div></li>
+              <li><span class="wk">Week 8</span><div><strong>AI specializations lab</strong><small>Vision, NLP, GenAI, recommendations, time series, speech</small></div></li>
+              <li><span class="wk">Week 9</span><div><strong>Capstone: design</strong><small>Problem framing, baseline model and application plan</small></div></li>
+              <li><span class="wk">Week 10</span><div><strong>Capstone: deploy and showcase</strong><small>FastAPI or Streamlit app, deployment and final presentation</small></div></li>
+            </ol>
+          </div>
+        </article>
+
+        <!-- Coming soon -->
+        <div class="soon-head reveal">
+          <h3>Opening soon</h3>
+          <span class="line"></span>
+        </div>
+
+        <div class="soon-grid two">
+          <article class="glass card soon reveal tilt">
+            <span class="badge badge-soon">Opening soon</span>
+            <div class="icon-bubble light"><svg><use href="#i-globe"/></svg></div>
+            <h4>Full-Stack Web Development</h4>
+            <p>Frontend to backend to deployment. Build and ship complete, real-world web products.</p>
+            <button class="notify" type="button">Notify me</button>
+          </article>
+          <article class="glass card soon reveal tilt">
+            <span class="badge badge-soon">Opening soon</span>
+            <div class="icon-bubble light"><svg><use href="#i-cloud"/></svg></div>
+            <h4>Cloud Computing</h4>
+            <p>Servers, storage, networking and deployment on the cloud, from first account to live app.</p>
+            <button class="notify" type="button">Notify me</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TUTORING (dark band) ===================== -->
+    <section id="tutoring" class="section dark-band">
+      <div class="band-blobs" aria-hidden="true"><span></span><span></span></div>
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Focused help, exactly where you need it.</h2>
+          <p>Personal tutoring for students who want to master the fundamentals, clear exams and crack placements.</p>
+        </div>
+
+        <div class="tutor-cards tutor-highlights reveal">
+          <article class="glass card mini mini-stat tilt">
+            <div class="mini-figure"><b>3</b><span>sessions<br />every week</span></div>
+            <p>Three live, personalized sessions a week keep you moving steadily, never rushed and never stalled.</p>
+          </article>
+          <article class="glass card mini mini-stat tilt">
+            <div class="mini-figure"><span class="why-ic"><svg><use href="#i-chat"/></svg></span><span>Mentor access<br />in between</span></div>
+            <p>Stuck between sessions? Reach out to your mentor and get unstuck, without waiting for the next class.</p>
+          </article>
+          <article class="glass card mini tilt">
+            <h4>Coursework support</h4>
+            <p>Syllabus, assignments and lab programs, explained properly.</p>
+          </article>
+        </div>
+
+        <div class="tabs reveal" role="tablist">
+          <span class="tab-indicator" aria-hidden="true"></span>
+          <button class="tab active" role="tab" aria-selected="true" aria-controls="panel-coding" id="tab-coding"><svg class="ic"><use href="#i-code"/></svg> Coding tutoring</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="panel-apti" id="tab-apti"><svg class="ic"><use href="#i-percent"/></svg> Aptitude tutoring</button>
+        </div>
+
+        <!-- Coding tutoring -->
+        <div class="tab-panel active" id="panel-coding" role="tabpanel" aria-labelledby="tab-coding">
+          <div class="tutor-grid">
+            <article class="glass tutor-hero">
+              <span class="badge badge-live"><span class="pulse"></span> Sessions available</span>
+              <h3>Coding Tutoring</h3>
+              <p>
+                Stuck on loops, pointers or recursion? Preparing for a coding round? Our tutors break it down
+                step by step, write code with you, and make sure the logic actually clicks.
+              </p>
+              <div class="pills">
+                <span>Python</span><span>Java</span><span>SQL</span><span>DSA</span>
+              </div>
+              <div class="featured-actions">
+                <a href="#contact" class="btn btn-white">Book a session <svg class="ic"><use href="#i-arrow"/></svg></a>
+                <a href="#contact" class="btn btn-outline">Talk to us</a>
+              </div>
+            </article>
+
+          </div>
+
+          <div class="tutor-cards topic-cards">
+            <article class="glass card mini tilt">
+              <h4>Python</h4>
+              <p>Clean, readable code from your first program to real projects.</p>
+              <div class="sub-tags"><span>Syntax and data types</span><span>Control flow and loops</span><span>Functions</span><span>Lists, dicts, sets and tuples</span><span>Object-oriented programming</span><span>File handling</span><span>Exceptions</span><span>Modules and libraries</span></div>
+            </article>
+            <article class="glass card mini tilt">
+              <h4>Java</h4>
+              <p>Strong OOP foundations, written the way Java is meant to be written.</p>
+              <div class="sub-tags"><span>Syntax and data types</span><span>Control flow and loops</span><span>Classes and objects</span><span>Inheritance and polymorphism</span><span>Strings</span><span>Collections framework</span><span>Exception handling</span><span>File I/O</span></div>
+            </article>
+            <article class="glass card mini tilt">
+              <h4>SQL</h4>
+              <p>Ask the right questions of your data and get clean answers.</p>
+              <div class="sub-tags"><span>SELECT and filtering</span><span>Sorting and aliases</span><span>Joins</span><span>GROUP BY and aggregates</span><span>Subqueries</span><span>Keys and indexes</span><span>Normalization</span><span>Views and transactions</span></div>
+            </article>
+            <article class="glass card mini tilt">
+              <h4>Data structures and algorithms</h4>
+              <p>From arrays to graphs, with pattern-based problem solving and regular practice.</p>
+              <div class="sub-tags"><span>Arrays and strings</span><span>Linked lists</span><span>Stacks and queues</span><span>Recursion</span><span>Searching and sorting</span><span>Trees</span><span>Graphs</span><span>Dynamic programming</span></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Aptitude tutoring -->
+        <div class="tab-panel" id="panel-apti" role="tabpanel" aria-labelledby="tab-apti" hidden>
+          <div class="tutor-grid">
+            <article class="glass tutor-hero">
+              <span class="badge badge-live"><span class="pulse"></span> Sessions available</span>
+              <h3>Aptitude Tutoring</h3>
+              <p>
+                Aptitude decides who moves to the next round. We teach the shortcuts, the patterns and the
+                time management that turn tricky questions into quick marks.
+              </p>
+              <div class="pills">
+                <span>Quantitative</span><span>Logical reasoning</span><span>Verbal ability</span><span>Data interpretation</span>
+              </div>
+              <div class="featured-actions">
+                <a href="#contact" class="btn btn-white">Book a session <svg class="ic"><use href="#i-arrow"/></svg></a>
+                <a href="#contact" class="btn btn-outline">Talk to us</a>
+              </div>
+            </article>
+
+            <div class="tutor-cards">
+              <article class="glass card mini tilt">
+                <h4>Quantitative aptitude</h4>
+                <p>Solid concepts plus fast methods for every topic.</p>
+                <div class="sub-tags"><span>Number system</span><span>Percentages</span><span>Profit and loss</span><span>Ratio and proportion</span><span>Averages</span><span>Time and work</span><span>Speed and distance</span><span>Interest</span><span>Permutations</span><span>Probability</span></div>
+              </article>
+              <article class="glass card mini tilt">
+                <h4>Logical reasoning</h4>
+                <p>Spot the pattern and solve with a clear method.</p>
+                <div class="sub-tags"><span>Series</span><span>Coding-decoding</span><span>Blood relations</span><span>Directions</span><span>Seating arrangement</span><span>Puzzles</span><span>Syllogisms</span><span>Data sufficiency</span></div>
+              </article>
+              <article class="glass card mini tilt">
+                <h4>Verbal ability</h4>
+                <p>Read faster, write cleaner and choose the right word.</p>
+                <div class="sub-tags"><span>Reading comprehension</span><span>Sentence correction</span><span>Error spotting</span><span>Fill in the blanks</span><span>Synonyms and antonyms</span><span>Para jumbles</span><span>Vocabulary</span></div>
+              </article>
+              <article class="glass card mini tilt">
+                <h4>Data interpretation</h4>
+                <p>Read charts and tables quickly and calculate with confidence.</p>
+                <div class="sub-tags"><span>Tables</span><span>Bar graphs</span><span>Line graphs</span><span>Pie charts</span><span>Caselets</span><span>Mixed graphs</span><span>Fast calculation</span></div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT / CTA ===================== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Ready to start learning?</h2>
+          <p>Have a question, or not sure where to begin? Reach out and we'll help you pick the right course or tutoring plan.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="glass wa-card reveal">
+            <span class="icon-bubble light"><svg><use href="#i-group"/></svg></span>
+            <h3>Join the ARC community</h3>
+            <p>Get updates on new batches, course openings and learning resources, and ask questions anytime in our WhatsApp group.</p>
+            <div class="wa-actions">
+              <div class="qr-wrap">
+                <button class="qr-btn" type="button" aria-label="Show QR code to join the WhatsApp group" aria-describedby="qr-pop">
+                  <svg><use href="#i-qr"/></svg> Scan QR
+                </button>
+                <div class="qr-pop" id="qr-pop" role="tooltip">
+                  <img src="assets/whatsapp-qr.svg" width="180" height="180" alt="QR code to join the ARC WhatsApp community" />
+                  <span>Scan with your phone camera to join</span>
+                </div>
+              </div>
+              <a href="https://chat.whatsapp.com/HBmslYtlJF7C3YRoPgd9ki" class="btn btn-white wa-link" data-wa-group target="_blank" rel="noopener">Join WhatsApp group <svg class="ic"><use href="#i-arrow"/></svg></a>
+            </div>
+          </div>
+
+          <div class="glass people-card reveal">
+            <h3>Talk to our team</h3>
+            <p>Call any of us directly.</p>
+            <ul class="people">
+              <li><a class="person" href="tel:+916374304895">
+                <span class="avatar"><svg><use href="#i-phone"/></svg></span>
+                <span class="person-num">+91 63743 04895</span>
+                <span class="call-tag">Call</span>
+              </a></li>
+              <li><a class="person" href="tel:+918754437457">
+                <span class="avatar"><svg><use href="#i-phone"/></svg></span>
+                <span class="person-num">+91 87544 37457</span>
+                <span class="call-tag">Call</span>
+              </a></li>
+              <li><a class="person" href="tel:+918754596858">
+                <span class="avatar"><svg><use href="#i-phone"/></svg></span>
+                <span class="person-num">+91 87545 96858</span>
+                <span class="call-tag">Call</span>
+              </a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#about" class="footer-logo" aria-label="ARC home">
+        <img src="assets/arc-logo-white.png?v=2" alt="ARC — Learn. Build. Rise." width="864" height="377" />
+      </a>
+      <p>© <span id="year"></span> ARC. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#tutoring">Tutoring</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js?v=7"></script>
+</body>
+</html>
